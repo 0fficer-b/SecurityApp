@@ -1,4 +1,6 @@
-﻿namespace SecurityApp.Models;
+﻿using System.Xml.Linq;
+
+namespace SecurityApp.Models;
 /// <summary>
 /// Документ о задержании; сведения о документе, оформленном при задержании, для передачи органам
 /// </summary>
@@ -13,7 +15,7 @@ public class DetentionDocument
         get => _number;
         set
         {
-            string.IsNullOrWhiteSpace(value);
+            ArgumentException.ThrowIfNullOrWhiteSpace(value);
             _number = value;
         }
     }
