@@ -1,6 +1,4 @@
-﻿using System.Xml.Linq;
-
-namespace SecurityApp.Models;
+﻿namespace SecurityApp.Models;
 /// <summary>
 /// Документ о задержании; сведения о документе, оформленном при задержании, для передачи органам
 /// </summary>
