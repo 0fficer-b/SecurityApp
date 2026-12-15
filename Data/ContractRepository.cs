@@ -15,12 +15,11 @@ public class ContractRepository : Repository<Contract>
         // items - договоры, которые уже лежат в хранилище (старые)
         foreach (var old in items)
         {
-            // Периоды НЕ пересекаются, если новый начинается после конца старого
-            // или заканчивается раньше начала старого. Такой старый договор не мешает.
+            
             bool noOverlap = contract.StartDate > old.EndDate || contract.EndDate < old.StartDate;
             if (noOverlap) continue;
 
-            // Периоды пересекаются: проверяем каждую квартиру нового договора
+            
             foreach (var item in contract.Items)
             {
                 if (old.Covers(item.Apartment))
@@ -32,7 +31,7 @@ public class ContractRepository : Repository<Contract>
             }
         }
 
-        // Конфликтов нет: родитель проверит Id и добавит договор в items
+        
         base.Add(contract);
     }
 

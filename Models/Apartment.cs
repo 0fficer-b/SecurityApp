@@ -11,7 +11,7 @@ public class Apartment : IEntity
     private int _floor;
     private DoorType _doorType;
     private BalconyType _balconyType;
-    private string _planFilePath = "";
+    private string _planDescription = "";
 
     public int Id
     {
@@ -86,17 +86,21 @@ public class Apartment : IEntity
         }
     }
 
-    public string PlanFilePath
+    /// <summary>
+    /// Текстовое описание плана квартиры: комнаты, площади, расположение.
+    /// Например: "2 комнаты: гостиная 18 кв. м, спальня 14 кв. м, кухня 9,6 кв. м; окна во двор".
+    /// </summary>
+    public string PlanDescription
     {
-        get => _planFilePath;
+        get => _planDescription;
         set
         {
             ArgumentException.ThrowIfNullOrWhiteSpace(value);
-            _planFilePath = value;
+            _planDescription = value;
         }
     }
 
-    public Apartment(int id, string address, int housefloors, bool hascodelock, HouseType houseType, int floor, DoorType doorType,  BalconyType balconyType,  string planFilePath)
+    public Apartment(int id, string address, int housefloors, bool hascodelock, HouseType houseType, int floor, DoorType doorType,  BalconyType balconyType,  string planDescription)
     {
         Id = id;
         Address = address;
@@ -106,6 +110,6 @@ public class Apartment : IEntity
         Floor = floor;
         DoorType = doorType;
         BalconyType = balconyType;
-        PlanFilePath = planFilePath;
+        PlanDescription = planDescription;
     }
 }
