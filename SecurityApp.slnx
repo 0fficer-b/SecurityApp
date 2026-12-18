@@ -1,3 +1,4 @@
-<Solution>
+﻿<Solution>
   <Project Path="SecurityApp.csproj" />
+  <Project Path="SecurityApp.Tests/SecurityApp.Tests.csproj" />
 </Solution>
