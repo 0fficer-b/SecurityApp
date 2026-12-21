@@ -87,8 +87,7 @@ public class Apartment : IEntity
     }
 
     /// <summary>
-    /// Текстовое описание плана квартиры: комнаты, площади, расположение.
-    /// Например: "2 комнаты: гостиная 18 кв. м, спальня 14 кв. м, кухня 9,6 кв. м; окна во двор".
+    /// Текстовое описание плана квартиры: комнаты, площади, расположение
     /// </summary>
     public string PlanDescription
     {
@@ -99,6 +98,11 @@ public class Apartment : IEntity
             _planDescription = value;
         }
     }
+
+    /// <summary>
+    /// Имя файла с картинкой плана в папке plans
+    /// </summary>
+    public string PlanImage { get; set; } = "";
 
     public Apartment(int id, string address, int housefloors, bool hascodelock, HouseType houseType, int floor, DoorType doorType,  BalconyType balconyType,  string planDescription)
     {

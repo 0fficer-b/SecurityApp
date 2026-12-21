@@ -35,6 +35,11 @@ public static class TestData
         var sadovaya7 = new Apartment(4, "ул. Садовая, д. 10, кв. 7", 12, true, HouseType.Brick, 5,
             DoorType.Other, BalconyType.Separate, "2 комнаты, 59,5 кв. м: гостиная 16 с балконом, спальня 12, кухня 14,4, " +
             "прихожая, санузел, кладовая");
+        // Картинки планов лежат в папке plans проекта
+        lenina12.PlanImage = "1.png";
+        lenina45.PlanImage = "2.png";
+        mira3.PlanImage = "3.png";
+        sadovaya7.PlanImage = "4.png";
         department.Apartments.Add(lenina12);
         department.Apartments.Add(lenina45);
         department.Apartments.Add(mira3);

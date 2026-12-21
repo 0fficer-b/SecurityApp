@@ -1,11 +1,17 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <OutputType>Exe</OutputType>
-    <TargetFramework>net10.0</TargetFramework>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <DefaultItemExcludes>$(DefaultItemExcludes);SecurityApp.Tests\**</DefaultItemExcludes>
   </PropertyGroup>
+
+  <!-- Картинки планов копируются в папку с программой при сборке -->
+  <ItemGroup>
+    <None Update="plans\**" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
 
 </Project>
